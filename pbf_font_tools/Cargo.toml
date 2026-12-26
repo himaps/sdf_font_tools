@@ -14,7 +14,8 @@ license.workspace = true
 [features]
 default = []
 freetype = ["dep:sdf_glyph_renderer", "sdf_glyph_renderer?/freetype"]
-freetype-system = ["dep:sdf_glyph_renderer", "sdf_glyph_renderer?/freetype-system"]
+# sdf_glyph_renderer 1.0.2 has no `freetype-system` feature: its `freetype` feature already links the system library.
+freetype-system = ["dep:sdf_glyph_renderer", "sdf_glyph_renderer?/freetype"]
 # Regenerate the protobuf source file using protoc, and write it back to the source tree.
 # Combine with protoc-vendored or protoc-from-src to control which protoc binary is used.
 # Without either of those features, protoc must be available in $PATH.
